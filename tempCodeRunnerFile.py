@@ -10,7 +10,7 @@ from imblearn.over_sampling import SMOTE
 # -------------------------
 # CONFIGURATION
 # -------------------------
-DATA_PATH = r"C:\Users\Ayush Awasthi\Desktop\Churn_predication\tel_churn.csv"
+DATA_PATH = r"C:\Users\sv394\OneDrive\Desktop\Churn_predication\tel_churn.csv"
 MODEL_PATH = "model.sav"
 
 app = Flask(__name__)

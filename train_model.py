@@ -6,7 +6,7 @@ from xgboost import XGBClassifier
 from imblearn.over_sampling import SMOTE
 
 # Load dataset
-df = pd.read_csv(r"C:\Users\Ayush Awasthi\Desktop\Churn_predication\tel_churn.csv")
+df = pd.read_csv(r"C:\Users\sv394\OneDrive\Desktop\Churn_predication\tel_churn.csv")
 
 # Features and target
 X = df.drop(columns=['Churn'])
